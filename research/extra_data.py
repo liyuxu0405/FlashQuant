@@ -17,7 +17,7 @@ END = 1793491200000 if MONTH == "2026-10" else 1796083200000
 DIR = Path("runs/october" if MONTH == "2026-10" else "runs/extra")
 
 
-def candidates(symbol):
+def candidates(symbol, first_ms=None):
     f = DIR / f"{symbol}-1m-{MONTH}.zip"
     if not f.exists():
         url = "https://data.binance.vision/data/futures/um/monthly/klines/" + quote(
@@ -38,7 +38,7 @@ def candidates(symbol):
                 raise ValueError(ts)
             day = (ts - START) // 86400000 + 1
             lo, hi = float(row[3]), float(row[2])
-            if not prev and ts != START:
+            if not prev and ts != (START if first_ms is None else first_ms):
                 raise ValueError((symbol, ts))
             if prev and ts != prev[0] + 60000:
                 raise ValueError((symbol, ts))
