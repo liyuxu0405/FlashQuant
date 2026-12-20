@@ -16,6 +16,12 @@ POLICIES = ("lock", "extend")
 
 
 def trigger(move, policy):
+    if policy == "small":
+        hits = np.flatnonzero((move <= -0.052) | (move >= 0.008))
+        if not len(hits):
+            return None, "timeout"
+        k = hits[0]
+        return k, "target" if move[k] >= 0.008 else "stop"
     peak = np.maximum.accumulate(move)
     if policy == "lock":
         # Approximate break-even for base-case fees and adverse exit slippage.
@@ -56,9 +62,9 @@ def replay(row, t, p, step, settlements, policy):
     return out
 
 
-def process(f):
+def process(f, output=OUT, policies=POLICIES):
     src = CACHE / (f.stem + ".json")
-    dest = OUT / src.name
+    dest = output / src.name
     rows = [r for r in json.loads(src.read_text()) if not r["early"]]
     if not rows:
         dest.write_text("[]")
@@ -80,7 +86,7 @@ def process(f):
         result = [
             replay(row, data["t"], data["p"], step, settlements, policy)
             for row in rows
-            for policy in POLICIES
+            for policy in policies
         ]
         dest.write_text(json.dumps(result))
         print(f.name, flush=True)

@@ -40,8 +40,18 @@ int main() {
         flow+=q;
         bars.back().quote+=q;
         double ref=0;
+#ifdef REVERSAL
+        if (bars.size()>=10 && sec-bars.front().sec==30 && flow>=50000) {
+            if (px>=bars.front().price*1.04) ref=-1;
+            if (px<=bars.front().price*0.96) ref=1;
+        }
+        static bool triggered=false;
+        if(ref!=0) triggered=true;
+        if(!triggered) continue;
+#else
         if(bars.size()>=10 && sec-bars.front().sec==30 && flow>=50000 &&
            px>=bars.front().price*1.02-1e-14) ref=bars.front().price;
+#endif
         Tick x={t,px,qty,ref,p[1]=='t'||p[1]=='T'};
         if(fwrite(&x,sizeof x,1,stdout)!=1) return 9;
     }
