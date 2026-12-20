@@ -103,10 +103,24 @@ def first_exit(p, a, b, side, avg, entry):
     return None
 
 
-def simulate(data, symbol, m, settle, start, side, signal_idx, rule, mode):
+def simulate(
+    data,
+    symbol,
+    m,
+    settle,
+    start,
+    side,
+    signal_idx,
+    rule,
+    mode,
+    decision_ms=None,
+    cost_log=None,
+):
     t, p = data["t"], data["p"]
     delay, slip = (500, 0.001) if mode == "base" else (1000, 0.002)
-    signal = int(t[signal_idx])
+    signal = int(t[signal_idx]) if decision_ms is None else decision_ms
+    if decision_ms is not None and not (t[signal_idx] < signal <= t[signal_idx + 1]):
+        raise ValueError("timer needs the last known print")
     i = t.searchsorted(signal + 200)
     step = float(m.step)
     budget = 100 / 3 if rule in ("ladder", "two") else 100
@@ -157,6 +171,21 @@ def simulate(data, symbol, m, settle, start, side, signal_idx, rule, mode):
         if size * ce >= float(m.minimum) and (ce / px - 1) * side <= 0.003:
             copied.append((ci, size, ce, 0.0005))
     cj = t.searchsorted(t[j] + delay)
+    if cost_log is not None:
+        for account, legs, end in (("lead", fills, j), ("copy", copied, cj)):
+            exit_px = p[end] * (1 - side * slip)
+            fee = sum(n * (px * rate + exit_px * 0.0005) for _, n, px, rate in legs)
+            impact = sum(
+                n * slip * (p[end] + (p[a] if rate == 0.0005 else 0))
+                for a, n, px, rate in legs
+            )
+            gross = sum(
+                n * side * (p[end] - (p[a] if rate == 0.0005 else px))
+                for a, n, px, rate in legs
+            )
+            cost_log[account] = dict(
+                gross=float(gross), fee=float(fee), slippage=float(impact)
+            )
     return dict(
         symbol=symbol,
         date=str(np.datetime64(start, "ms").astype("datetime64[D]")),

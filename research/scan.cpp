@@ -45,9 +45,11 @@ int main() {
             if (px>=bars.front().price*1.04) ref=-1;
             if (px<=bars.front().price*0.96) ref=1;
         }
+#ifndef FULL_HISTORY
         static bool triggered=false;
         if(ref!=0) triggered=true;
         if(!triggered) continue;
+#endif
 #else
         if(bars.size()>=10 && sec-bars.front().sec==30 && flow>=50000 &&
            px>=bars.front().price*1.02-1e-14) ref=bars.front().price;
