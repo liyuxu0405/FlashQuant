@@ -1,0 +1,118 @@
+{
+  "base_strength": {
+    "trades": 105,
+    "filled": 101,
+    "dates": 22,
+    "lead": {
+      "net": 63.252,
+      "wins": 48,
+      "without_top_day": 38.223,
+      "without_top_coin": 5.129,
+      "without_top2_coins": -21.703,
+      "closed_dd_pct": 5.473,
+      "daily_ci": [
+        -25.488,
+        158.672
+      ]
+    },
+    "copy": {
+      "net": 11.683,
+      "wins": 47,
+      "without_top_day": 6.37,
+      "without_top_coin": 0.893,
+      "without_top2_coins": -4.408,
+      "closed_dd_pct": 5.92,
+      "daily_ci": [
+        -5.804,
+        30.596
+      ]
+    }
+  },
+  "base_aligned": {
+    "trades": 107,
+    "filled": 102,
+    "dates": 22,
+    "lead": {
+      "net": 5.659,
+      "wins": 43,
+      "without_top_day": -11.407,
+      "without_top_coin": -3.063,
+      "without_top2_coins": -8.164,
+      "closed_dd_pct": 4.283,
+      "daily_ci": [
+        -84.781,
+        92.221
+      ]
+    },
+    "copy": {
+      "net": -0.913,
+      "wins": 42,
+      "without_top_day": -4.422,
+      "without_top_coin": -1.65,
+      "without_top2_coins": -2.313,
+      "closed_dd_pct": 4.836,
+      "daily_ci": [
+        -17.388,
+        15.084
+      ]
+    }
+  },
+  "stress_strength": {
+    "trades": 105,
+    "filled": 97,
+    "dates": 22,
+    "lead": {
+      "net": 36.857,
+      "wins": 47,
+      "without_top_day": 13.803,
+      "without_top_coin": -13.801,
+      "without_top2_coins": -29.65,
+      "closed_dd_pct": 5.756,
+      "daily_ci": [
+        -49.16,
+        129.739
+      ]
+    },
+    "copy": {
+      "net": 5.225,
+      "wins": 42,
+      "without_top_day": -0.071,
+      "without_top_coin": -3.477,
+      "without_top2_coins": -6.615,
+      "closed_dd_pct": 5.94,
+      "daily_ci": [
+        -12.351,
+        24.616
+      ]
+    }
+  },
+  "stress_aligned": {
+    "trades": 107,
+    "filled": 101,
+    "dates": 22,
+    "lead": {
+      "net": -20.99,
+      "wins": 42,
+      "without_top_day": -36.636,
+      "without_top_coin": -22.59,
+      "without_top2_coins": -23.395,
+      "closed_dd_pct": 4.62,
+      "daily_ci": [
+        -112.464,
+        63.065
+      ]
+    },
+    "copy": {
+      "net": -4.003,
+      "wins": 39,
+      "without_top_day": -7.231,
+      "without_top_coin": -4.974,
+      "without_top2_coins": -5.312,
+      "closed_dd_pct": 4.638,
+      "daily_ci": [
+        -21.914,
+        13.829
+      ]
+    }
+  }
+}

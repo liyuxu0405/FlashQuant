@@ -1,0 +1,350 @@
+{
+  "base_strength_11": {
+    "trades": 177,
+    "filled": 166,
+    "dates": 28,
+    "lead": {
+      "net": 29.905,
+      "wins": 70,
+      "without_top_day": -84.276,
+      "without_top_coin": -10.895,
+      "without_top2_coins": -46.026,
+      "closed_dd_pct": 11.275,
+      "daily_ci": [
+        -234.381,
+        346.177
+      ]
+    },
+    "copy": {
+      "net": 7.103,
+      "wins": 66,
+      "without_top_day": -14.617,
+      "without_top_coin": -1.175,
+      "without_top2_coins": -9.29,
+      "closed_dd_pct": 9.16,
+      "daily_ci": [
+        -42.268,
+        66.58
+      ]
+    }
+  },
+  "base_strength_10": {
+    "trades": 235,
+    "filled": 215,
+    "dates": 30,
+    "lead": {
+      "net": 151.705,
+      "wins": 100,
+      "without_top_day": 88.44,
+      "without_top_coin": 18.727,
+      "without_top2_coins": -16.323,
+      "closed_dd_pct": 5.322,
+      "daily_ci": [
+        -43.933,
+        373.705
+      ]
+    },
+    "copy": {
+      "net": 35.03,
+      "wins": 93,
+      "without_top_day": 23.108,
+      "without_top_coin": 10.107,
+      "without_top2_coins": 2.862,
+      "closed_dd_pct": 3.781,
+      "daily_ci": [
+        2.562,
+        72.911
+      ]
+    }
+  },
+  "base_strength_both": {
+    "trades": 412,
+    "filled": 381,
+    "dates": 58,
+    "lead": {
+      "net": 181.61,
+      "wins": 170,
+      "without_top_day": 67.429,
+      "without_top_coin": 103.495,
+      "without_top2_coins": 68.445,
+      "closed_dd_pct": 12.437,
+      "daily_ci": [
+        -157.116,
+        566.958
+      ]
+    },
+    "copy": {
+      "net": 42.133,
+      "wins": 159,
+      "without_top_day": 20.412,
+      "without_top_coin": 27.191,
+      "without_top2_coins": 19.353,
+      "closed_dd_pct": 8.974,
+      "daily_ci": [
+        -18.955,
+        112.836
+      ]
+    }
+  },
+  "base_aligned_11": {
+    "trades": 180,
+    "filled": 166,
+    "dates": 28,
+    "lead": {
+      "net": 70.623,
+      "wins": 74,
+      "without_top_day": -43.558,
+      "without_top_coin": -6.275,
+      "without_top2_coins": -38.021,
+      "closed_dd_pct": 7.806,
+      "daily_ci": [
+        -203.581,
+        399.657
+      ]
+    },
+    "copy": {
+      "net": 17.748,
+      "wins": 71,
+      "without_top_day": -3.973,
+      "without_top_coin": 0.055,
+      "without_top2_coins": -7.714,
+      "closed_dd_pct": 8.107,
+      "daily_ci": [
+        -33.142,
+        80.198
+      ]
+    }
+  },
+  "base_aligned_10": {
+    "trades": 232,
+    "filled": 212,
+    "dates": 30,
+    "lead": {
+      "net": 77.661,
+      "wins": 100,
+      "without_top_day": 7.574,
+      "without_top_coin": -24.715,
+      "without_top2_coins": -52.541,
+      "closed_dd_pct": 8.672,
+      "daily_ci": [
+        -122.789,
+        311.814
+      ]
+    },
+    "copy": {
+      "net": 17.685,
+      "wins": 91,
+      "without_top_day": 5.845,
+      "without_top_coin": -1.535,
+      "without_top2_coins": -7.594,
+      "closed_dd_pct": 6.217,
+      "daily_ci": [
+        -14.075,
+        54.643
+      ]
+    }
+  },
+  "base_aligned_both": {
+    "trades": 412,
+    "filled": 378,
+    "dates": 58,
+    "lead": {
+      "net": 148.284,
+      "wins": 174,
+      "without_top_day": 34.103,
+      "without_top_coin": 49.717,
+      "without_top2_coins": -5.785,
+      "closed_dd_pct": 8.672,
+      "daily_ci": [
+        -191.438,
+        531.597
+      ]
+    },
+    "copy": {
+      "net": 35.433,
+      "wins": 162,
+      "without_top_day": 13.712,
+      "without_top_coin": 14.297,
+      "without_top2_coins": 3.236,
+      "closed_dd_pct": 7.505,
+      "daily_ci": [
+        -25.379,
+        105.557
+      ]
+    }
+  },
+  "stress_strength_11": {
+    "trades": 179,
+    "filled": 166,
+    "dates": 28,
+    "lead": {
+      "net": -4.443,
+      "wins": 70,
+      "without_top_day": -118.501,
+      "without_top_coin": -36.709,
+      "without_top2_coins": -67.786,
+      "closed_dd_pct": 12.597,
+      "daily_ci": [
+        -267.743,
+        312.182
+      ]
+    },
+    "copy": {
+      "net": 11.868,
+      "wins": 69,
+      "without_top_day": -13.083,
+      "without_top_coin": -2.195,
+      "without_top2_coins": -11.19,
+      "closed_dd_pct": 10.19,
+      "daily_ci": [
+        -42.055,
+        79.136
+      ]
+    }
+  },
+  "stress_strength_10": {
+    "trades": 235,
+    "filled": 206,
+    "dates": 30,
+    "lead": {
+      "net": 103.777,
+      "wins": 96,
+      "without_top_day": 42.884,
+      "without_top_coin": -20.632,
+      "without_top2_coins": -52.782,
+      "closed_dd_pct": 5.895,
+      "daily_ci": [
+        -84.237,
+        319.47
+      ]
+    },
+    "copy": {
+      "net": 17.528,
+      "wins": 84,
+      "without_top_day": 5.96,
+      "without_top_coin": -2.003,
+      "without_top2_coins": -7.184,
+      "closed_dd_pct": 4.373,
+      "daily_ci": [
+        -14.817,
+        53.442
+      ]
+    }
+  },
+  "stress_strength_both": {
+    "trades": 414,
+    "filled": 372,
+    "dates": 58,
+    "lead": {
+      "net": 99.334,
+      "wins": 166,
+      "without_top_day": -14.724,
+      "without_top_coin": 37.393,
+      "without_top2_coins": 5.243,
+      "closed_dd_pct": 14.529,
+      "daily_ci": [
+        -234.123,
+        482.819
+      ]
+    },
+    "copy": {
+      "net": 29.396,
+      "wins": 153,
+      "without_top_day": 4.445,
+      "without_top_coin": 18.914,
+      "without_top2_coins": 10.862,
+      "closed_dd_pct": 11.298,
+      "daily_ci": [
+        -34.505,
+        106.493
+      ]
+    }
+  },
+  "stress_aligned_11": {
+    "trades": 182,
+    "filled": 164,
+    "dates": 28,
+    "lead": {
+      "net": 33.766,
+      "wins": 74,
+      "without_top_day": -80.293,
+      "without_top_coin": -30.927,
+      "without_top2_coins": -60.826,
+      "closed_dd_pct": 9.197,
+      "daily_ci": [
+        -245.507,
+        368.151
+      ]
+    },
+    "copy": {
+      "net": 18.621,
+      "wins": 71,
+      "without_top_day": -6.33,
+      "without_top_coin": 1.896,
+      "without_top2_coins": -6.717,
+      "closed_dd_pct": 7.773,
+      "daily_ci": [
+        -36.001,
+        88.255
+      ]
+    }
+  },
+  "stress_aligned_10": {
+    "trades": 231,
+    "filled": 203,
+    "dates": 30,
+    "lead": {
+      "net": 17.73,
+      "wins": 95,
+      "without_top_day": -43.946,
+      "without_top_coin": -77.969,
+      "without_top2_coins": -100.019,
+      "closed_dd_pct": 11.127,
+      "daily_ci": [
+        -181.764,
+        239.484
+      ]
+    },
+    "copy": {
+      "net": 7.104,
+      "wins": 82,
+      "without_top_day": -2.823,
+      "without_top_coin": -9.004,
+      "without_top2_coins": -15.91,
+      "closed_dd_pct": 8.317,
+      "daily_ci": [
+        -23.717,
+        39.687
+      ]
+    }
+  },
+  "stress_aligned_both": {
+    "trades": 413,
+    "filled": 367,
+    "dates": 58,
+    "lead": {
+      "net": 51.496,
+      "wins": 169,
+      "without_top_day": -62.562,
+      "without_top_coin": -32.548,
+      "without_top2_coins": -73.7,
+      "closed_dd_pct": 11.127,
+      "daily_ci": [
+        -290.413,
+        437.27
+      ]
+    },
+    "copy": {
+      "net": 25.725,
+      "wins": 153,
+      "without_top_day": 0.774,
+      "without_top_coin": 6.528,
+      "without_top2_coins": -1.142,
+      "closed_dd_pct": 8.317,
+      "daily_ci": [
+        -37.948,
+        100.544
+      ]
+    }
+  }
+}
