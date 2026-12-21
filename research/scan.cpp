@@ -56,6 +56,14 @@ int main() {
 #endif
         Tick x={t,px,qty,ref,p[1]=='t'||p[1]=='T'};
         if(fwrite(&x,sizeof x,1,stdout)!=1) return 9;
+#ifdef PASSIVE
+        int64_t shock=0;
+        if(bars.size()>=10 && sec-bars.front().sec==30 && flow>=50000) {
+            if(px>=bars.front().price*1.04) shock=-1;
+            if(px<=bars.front().price*0.96) shock=1;
+        }
+        if(fwrite(&shock,sizeof shock,1,stdout)!=1) return 9;
+#endif
     }
     return last<0 || ferror(stdin) || fflush(stdout) ? 10:0;
 }
